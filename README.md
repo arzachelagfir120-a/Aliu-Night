@@ -1,2 +1,2 @@
 # Aliu-Night
-Tokyo night for aloucord
+Tokyo night for aliucord
